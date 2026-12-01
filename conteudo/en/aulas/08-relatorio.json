@@ -174,7 +174,7 @@
           "titulo": "1 · Complete Horizonte report",
           "min": "60 min",
           "dias": "1 a 2 dias",
-          "texto": "Put together the agreement (lesson 1), the inventory (2), the matrix (3), the checklists (4 and 5), the sheets (6), and the governance checklist (7) into a report using this lesson's template. Then compare your matrix with the <a href=\"https://linnoff88-dev.github.io/arckhe-/gabarito.html\" target=\"_blank\" rel=\"noopener\">lab's answer key</a>.",
+          "texto": "Put together the agreement (lesson 1), the inventory (2), the matrix (3), the checklists (4 and 5), the sheets (6), and the governance checklist (7) into a report using this lesson's template. Then compare your matrix with the <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/gabarito.html\" target=\"_blank\" rel=\"noopener\">lab's answer key</a>.",
           "pronto": "the report passes all 8 rubric criteria and covers the 12 flaws (F1 to F12) with evidence."
         },
         {
@@ -366,37 +366,37 @@
         },
         {
           "t": "Lab answer key (spoiler)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/gabarito.html",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/gabarito.html",
           "icone": "check"
         },
         {
           "t": "Professional 2030 Program",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/",
           "icone": "camadas"
         },
         {
           "t": "Professional 2030 Common Base",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/",
           "icone": "lista"
         },
         {
           "t": "AI Consultant Program",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/",
           "icone": "usuario"
         },
         {
           "t": "Horizonte Lab: Orders app (F1–F4)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/pecas/app-pedidos/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/pecas/app-pedidos/",
           "icone": "lupa"
         },
         {
           "t": "Horizonte Lab: Service summary (F10)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/pecas/resumo-atendimento/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/pecas/resumo-atendimento/",
           "icone": "lupa"
         },
         {
           "t": "Horizonte Distribuidora Lab: Inventory and shadow AI (F12)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/inventario.html",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/inventario.html",
           "icone": "lupa"
         }
       ]

@@ -1,22 +1,22 @@
 {
   "id": "prof2030-auditor",
   "lang": "pt-BR",
-  "url": "https://linnoff88-dev.github.io/arckhe-/",
+  "url": "https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/",
   "nome": "Auditor de IA",
   "sub": "Profissional 2030 · formaçêo",
   "icone": "escudo",
   "volta": {
     "t": "Área Profissional 2030",
-    "href": "https://linnoff88-dev.github.io/arckhe-/"
+    "href": "https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/"
   },
   "lado_card": {
     "rot": "Prática desta formaçêo",
     "t": "Empresa-laboratório com 12 falhas plantadas",
     "texto": "A Horizonte Distribuidora é fictícia e segura: tudo é HTML e JSON de exemplo, sem chave real. Cada aula manda achar algumas falhas.",
     "link": "Abrir o laboratório",
-    "href": "https://linnoff88-dev.github.io/arckhe-/"
+    "href": "https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/"
   },
-  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Profissional 2030</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · Avaliaçêo e triagem de riscos de IA: nêo é pentest, nem resposta a incidente, nem parecer jurídico. · <a href=\"https://www.ARCKHÉ AI/cursos/338-profissional-2030-auditor-de-ia-inventario-triagem-de-riscos-e-relatorio-8-aulas/\">Ficha deste curso no ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guia: como aprender IA</a>",
+  "rodape": "ARCKHÉ AI · conteúdo aberto e gratuito · formato ARCKHÉ Learning v7.2 · <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/\">Profissional 2030</a> · <a href=\"https://ARCKHÉ AI/\">ARCKHÉ AI</a> · Avaliaçêo e triagem de riscos de IA: nêo é pentest, nem resposta a incidente, nem parecer jurídico. · <a href=\"https://www.ARCKHÉ AI/cursos/338-profissional-2030-auditor-de-ia-inventario-triagem-de-riscos-e-relatorio-8-aulas/\">Ficha deste curso no ARCKHÉ AI</a> · <a href=\"https://www.ARCKHÉ AI/aprender-inteligencia-artificial/\">Guia: como aprender IA</a>",
   "videos": {},
   "inicio": {
     "kicker": "Profissional 2030 · formaçêo Auditor de IA · 8 aulas",
@@ -25,7 +25,7 @@
     "cta": "Começar pela aula 1",
     "cta2": {
       "t": "Ver o programa Profissional 2030",
-      "href": "https://linnoff88-dev.github.io/arckhe-/"
+      "href": "https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/"
     },
     "capa_alt": "Auditor de IA: avaliar e triar riscos de IA com método e evidência. Profissional 2030, ARCKHÉ AI.",
     "numeros": [
@@ -78,10 +78,10 @@
       {
         "t": "Faz parte do Profissional 2030",
         "itens": [
-          "Formaçêo do programa <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Profissional 2030</a>. Cada formaçêo terá certificaçêo ARCKHÉ; detalhes em breve.",
-          "Pré-requisito recomendado (nêo obrigatório): <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Base comum</a>.",
-          "Outras formações: <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Consultor</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Auditor</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Mentor</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-/\">Treinador</a>.",
-          "Prática: <a href=\"https://linnoff88-dev.github.io/arckhe-/\">empresa-laboratório Horizonte Distribuidora</a>."
+          "Formaçêo do programa <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/\">Profissional 2030</a>. Cada formaçêo terá certificaçêo ARCKHÉ; detalhes em breve.",
+          "Pré-requisito recomendado (nêo obrigatório): <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/\">Base comum</a>.",
+          "Outras formações: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/\">Consultor</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/\">Auditor</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/\">Mentor</a> · <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/\">Treinador</a>.",
+          "Prática: <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/\">empresa-laboratório Horizonte Distribuidora</a>."
         ]
       }
     ]

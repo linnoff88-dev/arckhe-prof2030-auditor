@@ -1,20 +1,9 @@
-﻿# prof2030-auditor
+[![arckhe-prof2030-auditor — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-prof2030-auditor/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
-
+# prof2030-auditor
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha no ARCKHÉ AI](https://www.ARCKHÉ AI/cursos/338-profissional-2030-auditor-de-ia-inventario-triagem-de-riscos-e-relatorio-8-aulas/)
-- [Guia: como aprender inteligência artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-prof2030-auditor/cursos/338-profissional-2030-auditor-de-ia-inventario-triagem-de-riscos-e-relatorio-8-aulas/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-prof2030-auditor/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-prof2030-auditor/cursos/)

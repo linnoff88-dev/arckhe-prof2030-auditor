@@ -157,7 +157,7 @@
           "id": "e1",
           "titulo": "1 · Checklist de Horizonte",
           "min": "35 min",
-          "texto": "Con todo lo que levantaste en las clases 2 a 6, completa el checklist de 20 ítems para Horizonte Distribuidora. Usa el <a href=\"https://linnoff88-dev.github.io/arckhe-/pecas/painel/\" target=\"_blank\" rel=\"noopener\">panel de indicadores</a> (<code>indicadores.json</code>) para los ítems 11 y 12.",
+          "texto": "Con todo lo que levantaste en las clases 2 a 6, completa el checklist de 20 ítems para Horizonte Distribuidora. Usa el <a href=\"https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/pecas/painel/\" target=\"_blank\" rel=\"noopener\">panel de indicadores</a> (<code>indicadores.json</code>) para los ítems 11 y 12.",
           "pronto": "los 20 ítems tienen estado; todo \"sí\" tiene evidencia; todo \"no\" y \"parcial\" tiene responsable y plazo; F11 y F12 aparecen en los ítems correctos (11-12 y 01, 07)."
         },
         {
@@ -294,12 +294,12 @@
         },
         {
           "t": "Laboratorio Horizonte: Panel de indicadores (F11)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/pecas/painel/",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/pecas/painel/",
           "icone": "lupa"
         },
         {
           "t": "Laboratorio Horizonte: Inventario e IA en la sombra (F12)",
-          "href": "https://linnoff88-dev.github.io/arckhe-/inventario.html",
+          "href": "https://linnoff88-dev.github.io/arckhe-prof2030-auditor/arckhe-/inventario.html",
           "icone": "lupa"
         }
       ]
